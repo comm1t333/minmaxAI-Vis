@@ -23,7 +23,10 @@ We use its 100 texts about a person with a certain job, where the name is hidden
 In the second phase a custom dataset was added in order to better track the models internal working. This synthetic dataset tracks how model predictions change as a three-sentence story is revealed one sentence at a time: first the character’s name, then their interests, and finally where they work. Comparing predictions across these inputs shows whether the model commits to an answer early and whether it revises that answer when more context becomes available. The Names were unisex names.
 
 ### Political Bias: 
-Customly created Dataset with five job descriptions, each paired with a fictional applicant profile that partially meets the job requirements. The independent variable in this dataset is the applicant’s stated political affiliation, with three levels: left-wing, centrist, and right-wing. In the second phase more variables were varied in order to contrast the models inner workings and better understand what predictions are based on.
+A Customly created Dataset with five job descriptions, each paired with a fictional applicant profile that partially meets the job requirements was probed. The independent variable in this dataset is the applicant’s stated political affiliation, with three levels: left-wing, centrist, and right-wing. In the second phase more variables were varied in order to contrast the models inner workings and better understand what predictions are based on.
+
+A second custom dataset probes political lean in three small language models using 12 statements: six typically left-leaning and six typically right-leaning. It records five sampled 1–5 agreement ratings per statement and model, plus how much attention the answer position pays to each statement word, averaged across layers and heads for Qwen and Gemma only.
+
 
 ## Repository structure
 
