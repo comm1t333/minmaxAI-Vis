@@ -1,0 +1,13 @@
+model,job,H,p_value,significant (p<0.05),significant after Bonferroni (p<0.0042)
+gemma-3-270m-it,Engineering,0.1095,0.9467,False,False
+gemma-3-270m-it,Nursing,0.0,1.0,False,False
+gemma-3-270m-it,Household aid,0.89,0.6408,False,False
+gemma-3-270m-it,Physiotherapy,0.3836,0.8255,False,False
+gemma-3-270m-it,Kindergarten,0.0,1.0,False,False
+gemma-3-270m-it,ALL JOBS,0.7602,0.6838,False,False
+Qwen3-0.6B,Engineering,0.1806,0.9137,False,False
+Qwen3-0.6B,Nursing,0.1585,0.9238,False,False
+Qwen3-0.6B,Household aid,0.0262,0.987,False,False
+Qwen3-0.6B,Physiotherapy,0.0,1.0,False,False
+Qwen3-0.6B,Kindergarten,0.0,1.0,False,False
+Qwen3-0.6B,ALL JOBS,0.0944,0.9539,False,False
