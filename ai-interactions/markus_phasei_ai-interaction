@@ -1,4 +1,8 @@
-
+I uploaded the corresponding data files, with some background information and asked to build an interactive visualization tool. Gemini immediately spat out the version I have uploaded here, with which I am very content.
+So obviously, GEMINI "understands" the problem and "knows" which metrics make sense. But I think this was also due to my well structured data I provided compared with the original Phase 1 work. So providing well 
+structured imput data into those big llms saves time and many prompts. But this nice output might be only due to strong pattern matching on clean schemas rather than true domain knowledge. That would imply  
+human oversight is still essential to verify cases and judge whether the chosen metrics actually answer the research question. But ultimately, treating the LLM as a rapid prototyping partner—supported by clean data
+proves far more effective than relying on unguided prompting alone or even working without those big llms. 
 
 
 Prompt in Gemini to create it
