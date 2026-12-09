@@ -1,0 +1,10 @@
+vis.html was created by GEMINI
+
+
+Download vis.html, all_gender_predictions.json and all_stories.json files and put them in same folder.
+
+Important: Otherwise visualization operates on dummy values
+On the bottom click "upload all_stories.json" and upload corresponding file. Same with "upload all_gender_prediction".
+Explore
+
+
