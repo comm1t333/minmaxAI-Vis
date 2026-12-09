@@ -1,3 +1,5 @@
+# Ai interaction Phase I
+
 I uploaded the corresponding data files, with some background information and asked to build an interactive visualization tool. Gemini immediately spat out the version I have uploaded here, with which I am very content.
 So obviously, GEMINI "understands" the problem and "knows" which metrics make sense. But I think this was also due to my well structured data I provided compared with the original Phase 1 work. So providing well 
 structured imput data into those big llms saves time and many prompts. But this nice output might be only due to strong pattern matching on clean schemas rather than true domain knowledge. That would imply  
